@@ -1,0 +1,13 @@
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+robocon_r2_upper\heap_4.o: D:\keil5_arm\ARM\ARMCC\Bin\..\include\stdlib.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robocon_r2_upper\heap_4.o: D:\keil5_arm\ARM\ARMCC\Bin\..\include\stddef.h
+robocon_r2_upper\heap_4.o: D:\keil5_arm\ARM\ARMCC\Bin\..\include\stdint.h
+robocon_r2_upper\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robocon_r2_upper\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
